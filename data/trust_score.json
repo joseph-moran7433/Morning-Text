@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29T10:30:07.306826+00:00",
-  "days_logged": 47,
+  "generated_at": "2026-11-30T10:30:05.674215+00:00",
+  "days_logged": 48,
   "warming_up": false,
   "warming_up_threshold_days": 14,
   "trust_score": 73,
   "by_lead_day": [
     {
       "days_ahead": 0,
-      "n": 44,
+      "n": 45,
       "insufficient_data": false,
-      "high_mae": 1.82,
-      "low_mae": 1.83,
-      "uniform_wrong_pct": 15.9
+      "high_mae": 1.81,
+      "low_mae": 1.8,
+      "uniform_wrong_pct": 15.6
     },
     {
       "days_ahead": 1,
