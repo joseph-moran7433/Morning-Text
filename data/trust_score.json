@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-30T10:30:05.674215+00:00",
-  "days_logged": 48,
+  "generated_at": "2026-12-01T10:30:05.858584+00:00",
+  "days_logged": 49,
   "warming_up": false,
   "warming_up_threshold_days": 14,
   "trust_score": 73,
   "by_lead_day": [
     {
       "days_ahead": 0,
-      "n": 45,
+      "n": 46,
       "insufficient_data": false,
-      "high_mae": 1.81,
-      "low_mae": 1.8,
-      "uniform_wrong_pct": 15.6
+      "high_mae": 1.99,
+      "low_mae": 1.77,
+      "uniform_wrong_pct": 15.2
     },
     {
       "days_ahead": 1,
-      "n": 42,
+      "n": 43,
       "insufficient_data": false,
-      "high_mae": 1.97,
-      "low_mae": 2.19,
-      "uniform_wrong_pct": 16.7
+      "high_mae": 2.08,
+      "low_mae": 2.16,
+      "uniform_wrong_pct": 16.3
     },
     {
       "days_ahead": 2,
