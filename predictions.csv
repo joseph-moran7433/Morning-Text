@@ -384,3 +384,10 @@ run_timestamp,target_date,days_ahead,predicted_high,predicted_low,predicted_unif
 2026-12-07T05:30:07.953321-05:00,2026-12-11,4,46,37,"ACUs + fleece jacket, gloves",,normal
 2026-12-07T05:30:07.953321-05:00,2026-12-12,5,50,37,"ACUs + fleece jacket, gloves",,normal
 2026-12-07T05:30:07.953321-05:00,2026-12-13,6,56,36,"ACUs + fleece jacket, gloves",,normal
+2026-12-08T05:30:06.290687-05:00,2026-12-08,0,49,36,"ACUs + fleece jacket, gloves",,normal
+2026-12-08T05:30:06.290687-05:00,2026-12-09,1,50,35,"ACUs + fleece jacket, gloves",,normal
+2026-12-08T05:30:06.290687-05:00,2026-12-10,2,48,33,"ACUs + fleece jacket, gloves",,normal
+2026-12-08T05:30:06.290687-05:00,2026-12-11,3,47,38,"ACUs + fleece jacket, gloves",,normal
+2026-12-08T05:30:06.290687-05:00,2026-12-12,4,48,36,"ACUs + fleece jacket, gloves",,normal
+2026-12-08T05:30:06.290687-05:00,2026-12-13,5,54,34,"ACUs + fleece jacket, gloves",,normal
+2026-12-08T05:30:06.290687-05:00,2026-12-14,6,56,43,ACUs + jacket,,normal
