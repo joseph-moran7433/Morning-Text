@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-29T10:30:33.241222+00:00",
-  "days_logged": 74,
+  "generated_at": "2026-12-30T10:30:10.216056+00:00",
+  "days_logged": 75,
   "warming_up": false,
   "warming_up_threshold_days": 14,
   "trust_score": 73,
   "by_lead_day": [
     {
       "days_ahead": 0,
-      "n": 70,
+      "n": 71,
       "insufficient_data": false,
-      "high_mae": 1.96,
-      "low_mae": 2.41,
-      "uniform_wrong_pct": 15.7
+      "high_mae": 1.95,
+      "low_mae": 2.38,
+      "uniform_wrong_pct": 15.5
     },
     {
       "days_ahead": 1,
-      "n": 67,
+      "n": 68,
       "insufficient_data": false,
-      "high_mae": 2.08,
+      "high_mae": 2.1,
       "low_mae": 2.59,
-      "uniform_wrong_pct": 13.4
+      "uniform_wrong_pct": 13.2
     },
     {
       "days_ahead": 2,
-      "n": 64,
+      "n": 65,
       "insufficient_data": false,
       "high_mae": 2.25,
       "low_mae": 2.74,
-      "uniform_wrong_pct": 10.9
+      "uniform_wrong_pct": 10.8
     },
     {
       "days_ahead": 3,
-      "n": 62,
+      "n": 63,
       "insufficient_data": false,
-      "high_mae": 2.78,
-      "low_mae": 3.29,
-      "uniform_wrong_pct": 17.7
+      "high_mae": 2.74,
+      "low_mae": 3.26,
+      "uniform_wrong_pct": 17.5
     },
     {
       "days_ahead": 4,
-      "n": 59,
+      "n": 60,
       "insufficient_data": false,
-      "high_mae": 3.18,
+      "high_mae": 3.16,
       "low_mae": 3.75,
-      "uniform_wrong_pct": 20.3
+      "uniform_wrong_pct": 20.0
     },
     {
       "days_ahead": 5,
-      "n": 57,
+      "n": 58,
       "insufficient_data": false,
-      "high_mae": 4.38,
-      "low_mae": 4.5,
-      "uniform_wrong_pct": 28.1
+      "high_mae": 4.3,
+      "low_mae": 4.47,
+      "uniform_wrong_pct": 27.6
     },
     {
       "days_ahead": 6,
-      "n": 55,
+      "n": 56,
       "insufficient_data": false,
-      "high_mae": 4.31,
-      "low_mae": 5.28,
-      "uniform_wrong_pct": 30.9
+      "high_mae": 4.26,
+      "low_mae": 5.22,
+      "uniform_wrong_pct": 30.4
     }
   ]
 }
