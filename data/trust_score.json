@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-31T10:30:20.109060+00:00",
-  "days_logged": 76,
+  "generated_at": "2027-01-01T10:30:07.116307+00:00",
+  "days_logged": 77,
   "warming_up": false,
   "warming_up_threshold_days": 14,
   "trust_score": 73,
   "by_lead_day": [
     {
       "days_ahead": 0,
-      "n": 72,
+      "n": 73,
       "insufficient_data": false,
-      "high_mae": 1.93,
-      "low_mae": 2.4,
-      "uniform_wrong_pct": 15.3
+      "high_mae": 1.92,
+      "low_mae": 2.39,
+      "uniform_wrong_pct": 16.4
     },
     {
       "days_ahead": 1,
-      "n": 69,
+      "n": 70,
       "insufficient_data": false,
-      "high_mae": 2.08,
-      "low_mae": 2.6,
-      "uniform_wrong_pct": 13.0
+      "high_mae": 2.07,
+      "low_mae": 2.59,
+      "uniform_wrong_pct": 14.3
     },
     {
       "days_ahead": 2,
-      "n": 66,
+      "n": 67,
       "insufficient_data": false,
-      "high_mae": 2.23,
+      "high_mae": 2.21,
       "low_mae": 2.81,
-      "uniform_wrong_pct": 10.6
+      "uniform_wrong_pct": 11.9
     },
     {
       "days_ahead": 3,
-      "n": 64,
+      "n": 65,
       "insufficient_data": false,
       "high_mae": 2.71,
-      "low_mae": 3.32,
-      "uniform_wrong_pct": 17.2
+      "low_mae": 3.35,
+      "uniform_wrong_pct": 18.5
     },
     {
       "days_ahead": 4,
-      "n": 61,
+      "n": 62,
       "insufficient_data": false,
-      "high_mae": 3.12,
-      "low_mae": 3.76,
-      "uniform_wrong_pct": 19.7
+      "high_mae": 3.14,
+      "low_mae": 3.8,
+      "uniform_wrong_pct": 21.0
     },
     {
       "days_ahead": 5,
-      "n": 59,
+      "n": 60,
       "insufficient_data": false,
-      "high_mae": 4.28,
-      "low_mae": 4.42,
-      "uniform_wrong_pct": 27.1
+      "high_mae": 4.21,
+      "low_mae": 4.43,
+      "uniform_wrong_pct": 28.3
     },
     {
       "days_ahead": 6,
-      "n": 57,
+      "n": 58,
       "insufficient_data": false,
-      "high_mae": 4.22,
-      "low_mae": 5.2,
-      "uniform_wrong_pct": 29.8
+      "high_mae": 4.18,
+      "low_mae": 5.15,
+      "uniform_wrong_pct": 31.0
     }
   ]
 }
